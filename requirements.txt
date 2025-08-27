@@ -1,0 +1,3 @@
+PySide6
+psutil
+send2trash
